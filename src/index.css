@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gladolia';
+  src: url('/fonts/GladoliaDEMO-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mileast';
+  src: url('/fonts/Mileast.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mileast';
+  src: url('/fonts/Mileast Italic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Victory Striker Sans';
+  src: url('/fonts/Victory Striker Sans Demo.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-amber: #F59E0B;
+  --color-charcoal: #1a1a1a;
+  --color-dark: #0a0a0a;
+
+  --font-heading: "Victory Striker Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --font-victory: "Victory Striker Sans", sans-serif;
+  --font-gladolia: "Gladolia", serif;
+  --font-mileast: "Mileast", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-dark text-white font-body m-0 p-0 overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-wide;
+  }
+}
+
+/* Blueprint grid texture for loading screen */
+.blueprint-grid {
+  background-image: 
+    linear-gradient(rgba(245, 158, 11, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 158, 11, 0.1) 1px, transparent 1px),
+    linear-gradient(rgba(245, 158, 11, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 158, 11, 0.05) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+  background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px;
+}
+
+/* Utility classes for text shadow */
+.text-shadow-md {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+.text-shadow-lg {
+  text-shadow: 0 4px 8px rgba(0,0,0,0.9);
+}
+
+/* Hide scrollbar for cleaner look if desired, or just let default scroll */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F59E0B;
+}
